@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "testmachine-outcome-policies",
+  "description": "Have TestMachine check an agent's research against a policy's criteria, with feedback until it passes. Free, no account.",
+  "version": "1.0.0",
+  "author": { "name": "TestMachine", "email": "support@testmachine.ai" },
+  "homepage": "https://testmachine.ai",
+  "repository": "https://github.com/testmachine-ai/outcome-policies",
+  "license": "Apache-2.0",
+  "keywords": ["research", "quality", "review", "purchase research"],
+  "logo": "assets/logo.png"
+}

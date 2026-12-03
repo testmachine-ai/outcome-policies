@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "testmachine": { "type": "http", "url": "https://agents.testmachine.ai/mcp" }
+  }
+}
